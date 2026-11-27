@@ -1,0 +1,6 @@
+{
+  "name": "GridPulse Smart Energy Grid",
+  "description": "Real-time distributed smart energy grid monitoring platform with unsupervised Isolation Forest anomaly detection, Kafka event streaming, WebSocket telemetry, and Gemini AI diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
